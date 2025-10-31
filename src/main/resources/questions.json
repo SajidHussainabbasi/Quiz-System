@@ -1,0 +1,27 @@
+[
+  {
+    "questionText": "What is the capital of France?",
+    "options": ["Berlin", "Paris", "Madrid", "Rome"],
+    "correctAnswer": 1
+  },
+  {
+    "questionText": "Which language runs on the JVM?",
+    "options": ["Python", "Kotlin", "C++", "JavaScript"],
+    "correctAnswer": 1
+  },
+  {
+    "questionText": "2 + 2 * 2 = ?",
+    "options": ["6", "8", "4", "2"],
+    "correctAnswer": 0
+  },
+  {
+    "questionText": "Which data structure uses FIFO (First In, First Out)?",
+    "options": ["Stack", "Queue", "Array", "Tree"],
+    "correctAnswer": 1
+  },
+  {
+    "questionText": "Who developed the theory of relativity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Galileo Galilei"],
+    "correctAnswer": 1
+  }
+]
